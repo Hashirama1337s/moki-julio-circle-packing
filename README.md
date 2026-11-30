@@ -11,27 +11,42 @@ Moki & Julio · 2026 · version 2.7.1
 
 ## In plain words
 
-Take N equal coins and a tray of a fixed shape. Make the coins as large as possible without overlapping each other or
-the edge. Proofs of the best answer exist only for some small or special N (for the equilateral triangle: N <= 15 and the triangular numbers, and N = 16 in this repository), so mathematicians keep a public scoreboard of the best packings found so far: E. Specht's record tables at [Packomania](https://www.packomania.com/).
+**The big question.** Take N equal coins and a tray of a fixed shape. How large can the coins be without overlapping
+each other or the edge? The best answer is proved only for some small or special N, so mathematicians keep a public
+scoreboard of the best packings found so far: E. Specht's record tables at [Packomania](https://www.packomania.com/).
 
-![](brand/icon-picture.svg) **The idea in one picture.** **A parking lot with painted bays.** You want the widest possible bays for a given number of cars.
-**Where the picture breaks.** Our "cars" are perfect circles (or balls), the lot can be a triangle, a sphere or a ball in
-six dimensions, and the question is only about the biggest equal size, not about how cars get in.
+**The picture.** A speedrun leaderboard. A record goes up with a replay, two moderators check it, later runners beat
+some records, and an honest board keeps the beaten ones listed with who beat them. Our replay is a **certificate**: the
+radius plus the centre of every circle. Our moderators are two separately written programs that judge it with exact
+arithmetic (fractions, whole numbers, or guaranteed bounds for curved walls), so rounding cannot fool them. **Where the
+picture breaks.** A run is scored by time, a packing by the size of its circles. And proving that no better packing
+exists at all is a different kind of work from setting a record.
 
-We searched with a computer and found packings that beat 6,071 entries across 21 of those tables. Then others moved the
-frontier: by 2026-10-18 others had published better packings for 1,974 of them (sometimes a packing with more
-circles, minus the extras) and tied 34. We no longer claim those
-2,008; each one, with its source, is listed in [SUPERSEDED.csv](SUPERSEDED.csv). That leaves **4,063** still best-known
-on that date.
+**The surprise.** The board moved fast. Our computer search beat 6,071 entries across 21 tables (circles in flat trays,
+spheres, and balls in up to six dimensions). By 2026-10-18 others had beaten 1,974 of them (sometimes by taking a record
+packing of more circles and removing the extra ones) and tied 34. We no longer claim those 2,008; each, with its
+source, is in [SUPERSEDED.csv](SUPERSEDED.csv).
+
+**What was missing.** The best known packings of 16 circles in an equilateral triangle date from 1995 (Melissen &
+Schuur; Graham & Lubachevsky). As far as our search of 2026-09-26 found, nobody had proved them best; proofs existed
+for N up to 15 and for the triangular numbers (3, 6, 10, ...).
+
+**Where we are.** **4,063** of our records were still the best known on 2026-10-18, each checked by both programs. A
+record says "nobody has found better", not "nothing better exists". For 16 circles in a triangle we went further: a
+computer-assisted proof that no packing beats the 1995 radius, so it is **optimal**. Two such arrangements are known,
+and the proof does not say which is optimal, or whether both are. AI-assisted; nothing here is peer reviewed; full
+limits below.
 
 ![Six record packings of equal circles in a rectangle, a right triangle, a quarter circle, a half circle, a regular pentagon and a regular 15-gon](figures/packing_gallery.svg)
 
 *Six of the record packings that were still the best known on 2026-10-18, one per container shape, drawn from the certificates in this repository. In each, equal circles are as large as possible without overlapping each other or the edge. The percentage is how much larger the radius is than the published record it beat. Most gains are small (here 0.014 % to 0.37 %); the pictures show new arrangements, not new kinds of packing.*
 
-A record says "nobody has found better", not "nothing better exists". For one case we went further: for 16 equal
-circles in an equilateral triangle, the packing found in 1995 by Melissen & Schuur and by Graham & Lubachevsky is
-**optimal**. That proof is computer-assisted. Two such arrangements are known, and the proof does not say which of
-them is optimal, or whether both are.
+**Why it matters.** Anyone can check a claimed record with exact arithmetic, and a finite computer search closed a
+question about infinitely many arrangements of 16 circles.
+
+**If you want to build on this.** `python verify.py` (standard library only, about 5-15 minutes) re-checks every record
+and should end with `TOTAL: 6071 / 6071 verified by both checkers`. To test a packing of your own, see "Reproduce and
+reuse".
 
 ## At a glance
 
