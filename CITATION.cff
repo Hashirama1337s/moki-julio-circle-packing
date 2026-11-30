@@ -3,7 +3,7 @@ message: "If you use these packings or tools, please cite them as below."
 title: "New best-known packings of equal circles, spheres and hyperspheres in twenty-one Packomania containers (6,071 released; 4,063 still best-known on 2026-10-18)"
 authors:
   - name: "Moki & Julio"
-date-released: 2026-09-27
+date-released: "2026-11-17"
 version: "2.7.1"
 doi: 10.5281/zenodo.22981305
 repository-code: "https://github.com/Hashirama1337s/moki-julio-circle-packing"
