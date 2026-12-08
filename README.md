@@ -43,7 +43,7 @@ question about infinitely many arrangements of 16 circles.
 **Magic-trick line.** Sixteen coins in a triangle can sit in infinitely many ways, yet a finite list of exact checks
 proves that none of them beats a radius first found in 1995.
 
-**Ceiling line.** Records, not proofs, for all but one case: 2,008 have already been beaten or tied, and the rest can
+**Ceiling line.** Records, not proofs of the best possible, for all but one case: 2,008 have already been beaten or tied, and the rest can
 fall too. Only 1,340 packings are proved to beat every small nudge; the 16-circle proof does not pick between the two
 known arrangements. If you want to build on this: `python verify.py` (standard library only, about 5-15 minutes)
 re-checks every record and should end with `TOTAL: 6071 / 6071 verified by both checkers`. To test a packing of your
