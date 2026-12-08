@@ -79,7 +79,7 @@ own, see "Reproduce and reuse".
   tests for spheres and balls; irrational walls by exact algebra or rigorous rational enclosures).
 - **Local optimality.** For 1,340 packings, two checkers prove that no small nudge beats them (radius at most ours +
   Delta within an explicit distance rho; Delta <= 3e-22 r). The other 4,731 are not claimed locally optimal.
-- **Proof, N = 16 in a triangle.** Computer-assisted (exact branch-and-bound plus exact rational certificates):
+- **Proof, N = 16 in a triangle.** Proved by exact search (exact branch-and-bound plus exact rational certificates):
   r16 = 0.0786557494924822861883484505248561..., enclosed to within 3.6 x 10^-34. The certificate encloses both known
   optimal arrangements and does not decide between them. Optimality was known for N <= 15 and every triangular number; for N = 16 the repository's literature search found no earlier proof. Write-up: [proofs/triangle16/](proofs/triangle16/).
 
@@ -259,7 +259,7 @@ Release note - v2.7.1: adds Open doors and figures; corrections dated 2026-11-17
 
 ## Related projects
 
-- [szilassi-12](https://github.com/Hashirama1337s/szilassi-12): two computer-assisted theorems about polyhedra in which every face touches every other
+- [szilassi-12](https://github.com/Hashirama1337s/szilassi-12): two theorems about polyhedra in which every face touches every other
 - All projects: [the Moki & Julio lab map](https://github.com/Hashirama1337s)
 
 ---

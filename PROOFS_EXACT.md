@@ -1,4 +1,4 @@
-# Exact optimality: 4 circles in the 1 × 4/5 rectangle, 6 circles in the 1 × 3/5 rectangle (computer-assisted)
+# Exact optimality: 4 circles in the 1 × 4/5 rectangle, 6 circles in the 1 × 3/5 rectangle (exact certificates)
 
 **Correction (v2.6): both results are Ruda's (1970).** M. Ruda, *Körelhelyezések téglalapokon* [Packings of congruent circles in rectangles], MTA III. Osztály Közleményei 19 (1969, publ. 1970) 73–87; open scan: https://real-j.mtak.hu/502/1/MATFIZ_19.pdf. Ruda fixes the shorter side (pp. 73–74) and gives the
 extremal arrangements for n = 4 at every side ratio (pp. 78–79; part of the proof of his Lemma 5 is omitted "for brevity",

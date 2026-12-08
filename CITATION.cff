@@ -28,6 +28,6 @@ abstract: >-
   the unit sphere (ssp), and equal balls in the unit ball of dimension 4, 5 and 6 (hsp4, hsp5, hsp6), each with an exact certificate verified by
   two independently written exact checkers. Results already surpassed in the literature (including spherical-code constructions)
   are excluded by a prior-art gate. Also: 58 table entries shown optimal by Ruda's 1970 lemma (not marked on Packomania) and
-  complete, machine-checked exact proofs of two of Ruda's results. New in v2.7: a computer-assisted proof, checked by two
+  complete, machine-checked exact proofs of two of Ruda's results. New in v2.7: a proof by exact search, checked by two
   independently written checkers, that the best-known packing of 16 equal circles in an equilateral triangle is optimal
   (proofs/triangle16).

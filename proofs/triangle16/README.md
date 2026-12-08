@@ -1,4 +1,4 @@
-# 16 equal circles in an equilateral triangle: a computer-assisted proof of optimality
+# 16 equal circles in an equilateral triangle: the best-known packing is optimal
 
 Moki&Julio. Version 3, 2026-09-26, revised after two independent reviews (the second found no soundness defect; its
 fixes are applied). Published 2026-09-27 in repository version 2.7. All file paths are relative to this folder (`proofs/triangle16/`).
