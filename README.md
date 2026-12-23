@@ -13,6 +13,25 @@ Moki & Julio · 2026 · version 2.7.1
 
 ## In plain words
 
+**The question.** Take a number of equal coins and a tray of a fixed shape. How large can the coins be without overlapping? The best answer is proved only in a few cases, so mathematicians keep a public scoreboard of the best packings found so far.
+
+**The analogy.** It works like a speedrun leaderboard. A record goes up with a replay, two moderators check it, and later runners beat some of the records. Our replay is the exact position of every circle, and our moderators are two separately written programs that cannot be fooled by rounding.
+
+**The surprise.** The board moves fast. Our search beat 6,071 entries across 21 tables. By 2026-10-18, others had beaten or tied 2,008 of them, and we list each one.
+
+**What nobody knew.** The best known packings of 16 circles in an equal-sided triangle date from 1995. As far as our dated search found, nobody had proved that they cannot be beaten.
+
+**Where we are.** 4,063 of our records were still the best known on 2026-10-18. For 16 circles in an equal-sided triangle we went further and proved that no packing beats the 1995 size. Not yet reviewed by a human expert.
+
+**Why it matters.** Anyone can check a claimed record exactly, and one old record is now known to be unbeatable.
+
+**Magic-trick line.** Sixteen coins can sit in a triangle in infinitely many ways, and a finite list of checks proves that none beats 1995.
+
+**Ceiling line.** A record means "nobody has found better", not "nothing better exists". Any of our remaining records can still fall; only the 16-circle size is proved.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
 **The question.** Take N equal coins and a tray of a fixed shape. How large can the coins be without overlapping
 each other or the edge? The best answer is proved only for some small or special N, so mathematicians keep a public
 scoreboard of the best packings found so far: E. Specht's record tables at [Packomania](https://www.packomania.com/).
@@ -47,7 +66,11 @@ proves that none of them beats a radius first found in 1995.
 
 **Ceiling line.** Records, not proofs of the best possible, for all but one case: 2,008 have already been beaten or tied, and the rest can
 fall too. Only 1,340 packings are proved to beat every small nudge; the 16-circle proof does not pick between the two
-known arrangements. If you want to build on this: `python verify.py` (standard library only, about 5-15 minutes)
+known arrangements.
+
+</details>
+
+If you want to build on this: `python verify.py` (standard library only, about 5-15 minutes)
 re-checks every record and should end with `TOTAL: 6071 / 6071 verified by both checkers`. To test a packing of your
 own, see "Reproduce and reuse".
 
