@@ -169,14 +169,14 @@ def fig_gallery():
             ax.set_xlim(-1.03, 1.03); ax.set_ylim(-1.03, 1.03)
         ax.axis("off")
         gain = float(row["relative_gain"]) * 100
-        ax.set_title(f"{short_name(table)}, {n} circles\nradius +{gain:.3g} % over the record it beat", fontsize=14.5,
+        ax.set_title(f"{short_name(table)}, {n} circles\nradius +{gain:.3g} % over the record before it", fontsize=14.5,
                      color=TXT, pad=6)
         picks.append((table, n, row["new_radius"], row["published_radius"], row["relative_gain"], row["kind"]))
     save(fig, "packing_gallery.svg")
     return picks
 
 
-# ---- figure 2: the scoreboard ---------------------------------------------------------------------------------------------
+# ---- figure 2: the table of records ---------------------------------------------------------------------------------------------
 def fig_scoreboard():
     tables = sorted({r["shelf"] for r in released})
     cnt = {t: dict(rel=0, beaten=0, tied=0) for t in tables}
@@ -192,7 +192,7 @@ def fig_scoreboard():
     still = tot["rel"] - tot["beaten"] - tot["tied"]
     fig.text(0.03, 0.945, f"{fmt_int(tot['rel'])} records released; {fmt_int(still)} still the best known on 2026-10-18",
              fontsize=21, weight="bold")
-    fig.text(0.03, 0.905, "Per container. Records others have since beaten or tied are no longer claimed. "
+    fig.text(0.03, 0.905, "Per container. Records others have since improved or matched are no longer claimed. "
                                                   "Number at each bar: still best known (of released).",
              fontsize=14, color=AX)
     y = range(len(order))
@@ -200,8 +200,8 @@ def fig_scoreboard():
     b_ = [cnt[t]["beaten"] for t in order]
     t_ = [cnt[t]["tied"] for t in order]
     ax.barh(y, s_, height=0.72, color=CAT[0], label="still best known", ec=BG, lw=1)
-    ax.barh(y, b_, left=s_, height=0.72, color=CAT[1], label="since beaten by others", ec=BG, lw=1)
-    ax.barh(y, t_, left=[a + b for a, b in zip(s_, b_)], height=0.72, color=CAT[2], label="since tied", ec=BG, lw=1)
+    ax.barh(y, b_, left=s_, height=0.72, color=CAT[1], label="since improved by others", ec=BG, lw=1)
+    ax.barh(y, t_, left=[a + b for a, b in zip(s_, b_)], height=0.72, color=CAT[2], label="since matched", ec=BG, lw=1)
     ax.set_yticks(list(y))
     ax.set_yticklabels([NAMES[t].replace(" (equal 4-D balls)", "").replace(" (equal 5-D balls)", "")
                         .replace(" (equal 6-D balls)", "").replace(" (spheres)", ", spheres")

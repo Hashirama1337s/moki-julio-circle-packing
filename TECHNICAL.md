@@ -2,13 +2,13 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22981305.svg)](https://doi.org/10.5281/zenodo.22981305)
 
-## Notice (2026-10-18): 2,008 of these records have since been beaten or tied
+## Notice (2026-10-18): 2,008 of these records have since been improved or matched by others
 
 Since our last record release (v2.6, 2026-09-26), others have published better packings. **We no longer claim those cells as
 records.** Every one is listed in [`SUPERSEDED.csv`](SUPERSEDED.csv): table, N, our radius, the best-known radius, status,
 source, and how it was checked.
 
-| table | records published | beaten | tied | still best-known |
+| table | records published | since improved | since matched | still best-known |
 |---|---|---|---|---|
 | `csq` (square) | 2,213 | 1,727 | 0 | 486 |
 | `scu` (spheres in a cube) | 455 | 189 | 34 | 232 |
@@ -19,7 +19,7 @@ source, and how it was checked.
 | **total** | **6,071** | **1,974** | **34** | **4,063** |
 
 - **Square:** V. Patankar, [github.com/vidigoat/optimization-records](https://github.com/vidigoat/optimization-records)
-  (October 2026). 1,552 of his packings beat ours at the same N; in 175 more cells, one of his packings with more circles beats
+  (October 2026). 1,552 of his packings are larger than ours at the same N; in 175 more cells, one of his packings with more circles is larger than
   ours once the extra circles are removed. Every one of his files we use passed our exact checker A.
 - **Spheres in a cube:** Packomania's `scu` table as updated 4–17 October 2026, compared by printed radius, only at cells whose
   printed value changed after our 25 September snapshot. The page's update log credits these cells to X. Lai, J.-K. Hao, R. Xiao
@@ -29,17 +29,17 @@ source, and how it was checked.
 - **5-D and 6-D balls:** H. Cohn's table of spherical codes ([spherical-codes.org](https://spherical-codes.org/)), snapshot
   2026-10-18: a code of N points, or of N − 1 points plus a ball at the centre.
 - **Spheres in a sphere:** Patankar's packing of 917 spheres (exact check).
-- **Rules:** *beaten* = a newer packing with a radius more than 10⁻¹⁰ (relative) above ours; *tied* = within 10⁻¹⁰, the same
+- **Rules:** *improved* = a newer packing with a radius more than 10⁻¹⁰ (relative) above ours; *matched* = within 10⁻¹⁰, the same
   floor our records were claimed under, and a margin that small is not a claim we make. "Larger N" = removing circles or balls
   from a packing with more of them.
 - **The other 16 tables:** on 2026-10-18 every Packomania page still showed the values we compare against at every N we hold,
-  and our literature search (2024 to date) found no public data that beats them. Some sources could not be checked: papers whose
+  and our literature search (2024 to date) found no public data that exceeds them. Some sources could not be checked: papers whose
   data sit behind paywalls, and one repository (Whoneon/circlepack) that reports re-polishing an unnamed set. Packomania also has a queue of submissions that are not public yet. Any of these may change the list.
 - The certificates of superseded cells stay in the repository unchanged; they are still valid packings. `MANIFEST.csv`,
   `RESULTS_TABLE.md` and the sections below describe the records as released.
 
-**6,071 packings of equal circles, spheres and hyperspheres that beat the best-known records at the time of their release** (see
-the notice above for the 2,008 since beaten or tied) listed on
+**6,071 packings of equal circles, spheres and hyperspheres that improved the best-known records at the time of their release** (see
+the notice above for the 2,008 since improved or matched) listed on
 [Packomania](https://www.packomania.com/) (E. Specht's record tables), in twenty-one containers: ten whose tables had not changed since 2010–2013, the semicircle (untouched from April 2011 until
 September 2026), the square (from v1.6), whose large-N entries are Specht's own lattice packings, the regular pentagon
 (from v2.1; its table was last updated in March 2023), the regular 16-gon and 15-gon (from v2.2; tables last updated in
@@ -104,7 +104,7 @@ Per-N radii (30 digits, old and new) are in [`RESULTS_TABLE.md`](RESULTS_TABLE.m
   regular hexagon** (table 21), 73 more sizes in the older tables (`cpd` +5, `cpt` +15, `csq` +23, `cxd` +10, `ssp` +20);
   38 earlier records improved (38 of them our own envelope packings, below).
 - **Table 21 — equal circles in a regular hexagon (`chx`, Packomania page last updated December 2020):** **13 records**, N =
-  32, 55, 64, 66, 70, 83, 84, 88, 89, 95, 110, 117, 119. The cells we beat were credited to: Specht's program 9; Amore 4 (Amore's: N = 66, 70, 83 and 88). Largest gains over the bar:
+  32, 55, 64, 66, 70, 83, 84, 88, 89, 95, 110, 117, 119. The cells we improved were credited to: Specht's program 9; Amore 4 (Amore's: N = 66, 70, 83 and 88). Largest gains over the bar:
   N = 32 +0.0076 %, N = 66 +0.0068 %, N = 64 +0.0027 %; the gains at N = 117 and 119 are tiny (under one part in 10⁸), though above our 10⁻¹⁰ floor.
   Compared with Packomania's packing: 8 new arrangement; 4 small (unclear); 1 refinement.
 - **How (hexagon):** the regular-polygon solver of version 2.2 with k = 6 (`solver/kgon/`, driver `solver/chx/`): Packomania's or
@@ -114,7 +114,7 @@ Per-N radii (30 digits, old and new) are in [`RESULTS_TABLE.md`](RESULTS_TABLE.m
   published packings at the printed radius − 2 × 10⁻¹² and reject them at + 10⁻⁹ (the exception, N = 4, is a file whose packing is not
   the page's; nothing is claimed there), and at every claimed N the published file's own radius lies within about 10⁻¹² of the
   printed value, so gains above 10⁻¹⁰ are resolved.
-- **Claim policy (hexagon):** a record must beat, by more than one part in 10¹⁰ (and the printed radius by more than 2 × 10⁻¹²), the
+- **Claim policy (hexagon):** a record must exceed, by more than one part in 10¹⁰ (and the printed radius by more than 2 × 10⁻¹²), the
   largest radius at this or any larger N among Packomania's page, Packomania's own `txt/radius.txt` (it differs from the page at five
   sizes and lists 177 sizes the page does not show) and **Amore**, Physics of Fluids 35, 027130 (2023) (Zenodo 7574070, N ≤ 400, radii
   recomputed from his centres; above Packomania's at N = 89, 105 and 112). Where our own polish of Amore's packing went higher (N = 55 and 89), that polished radius was the bar.
@@ -124,7 +124,7 @@ Per-N radii (30 digits, old and new) are in [`RESULTS_TABLE.md`](RESULTS_TABLE.m
 - **Regular pentagon, 15-gon and 16-gon (30 new sizes: 15-gon 5, pentagon 15, 16-gon 10):** our earlier
   sweeps of these tables searched only the cells credited to Specht's program with N ≥ 49; this version searched all the others (the
   cells credited to Amore, and N ≤ 48). Largest gains over Packomania's radius: 15-gon N = 88 +0.028 %, 15-gon N = 97 +0.021 %, 16-gon N = 98 +0.020 %.
-  Each also beats, by more than one part in 10¹⁰, Amore's 2023 value at this or any larger N (recomputed from his centres; for the
+  Each also exceeds, by more than one part in 10¹⁰, Amore's 2023 value at this or any larger N (recomputed from his centres; for the
   pentagon our gate data now covers N = 2–200, not only 49–200); no new 16-gon size is in N = 151–200, where Lai et al. 2025 also applies.
 - **The other tables:** new sizes: `cpd` 5, `cpt` 15, `csq` 23, `cxd` 10, `ssp` 20; no further improvements outside our envelope. **Our own envelope:** 38 records
   that were our larger packings with circles removed (`csq` 38) were polished into the space the removed circles
@@ -134,7 +134,7 @@ Per-N radii (30 digits, old and new) are in [`RESULTS_TABLE.md`](RESULTS_TABLE.m
 - **Withdrawn (8):** balls in the 5-D ball, N = 89, 93, 95, 96, 106, 113, 115 and 119. On 2026-09-26 Henry Cohn's table of spherical codes
   (spherical-codes.org) listed new 5-D codes; with one ball at the centre they give the same radius as ours at N = 89, 95, 96, 113 and 115
   (equal within 10⁻¹²) and a larger one at N = 93, 106 and 119 (a code of N − 1 points on the sphere of radius 1 − r plus one ball at
-  the centre). Our search, restarted from his codes, did not beat them. The claim gate now fetches his table at every build, keeps
+  the centre). Our search, restarted from his codes, did not improve them. The claim gate now fetches his table at every build, keeps
   each fetch, and uses the best code ever listed.
 - **Tables re-checked:** on 2026-09-26 every radius on Packomania's twenty-one live pages used here (10,590 rows) still equals
   the values these records are compared against.
@@ -146,14 +146,14 @@ Per-N radii (30 digits, old and new) are in [`RESULTS_TABLE.md`](RESULTS_TABLE.m
   220 / 177 / 77);
   690 records improved by our own larger packings (below).
 - **Table 20 — equal spheres in a sphere (`ssp`, Packomania page last updated July 2026):** **567 records**, N = 144–1000
-  (435 at N = 401–1000, 132 at N = 101–400). The cells we beat were held by: Specht's own program 537; Zhou, Ren, He, Liu & Li 27; Lai et al. 3. Gains over the bar are
+  (435 at N = 401–1000, 132 at N = 101–400). The cells we improved were held by: Specht's own program 537; Zhou, Ren, He, Liu & Li 27; Lai et al. 3. Gains over the bar are
   small: median +7.9e-07 %, 68 by more than one part in 10⁶; largest N = 917 +0.009 %, N = 918 +0.0087 %, N = 412 +0.0049 %, N = 709 +0.0045 %. Compared with
   Packomania's packing: 476 refinement; 80 unclear (alignment); 8 new arrangement; 3 small (unclear).
 - **How (spheres in a sphere):** the ball solver of version 2.4 in three dimensions (`solver/hsp/`, `solver/ssp/`): Packomania's packing
   → sequential-LP polish → basin hopping; exact certification by the same two checkers with d = 3 (`checkers/certify_ball.py`,
   `checkers/verify_exact_ball.py`). Packomania serves its `ssp` coordinate files with the last centre's row left blank (N − 1 centres);
   that centre was rebuilt (`solver/ssp/missing.py`) to use Packomania's packing as a seed and to audit the table.
-- **Claim policy (spheres in a sphere):** a record must beat, by more than one part in 10¹⁰ (and the printed radius by more than
+- **Claim policy (spheres in a sphere):** a record must exceed, by more than one part in 10¹⁰ (and the printed radius by more than
   2 × 10⁻¹²), the largest of Packomania's printed radius, **Zhou, Ren, He, Liu & Li**, Computers & Operations Research 164 (2024)
   106522 (their tables for N ≤ 400, arXiv 2305.10023, read at their most favourable rounding; they are the bar at 1 of our sizes),
   Cohn's spherical codes in 3-D (alone or with a centre sphere) and the printed radius of any larger N. Huang & Yu (2012, N ≤ 72) were
@@ -161,7 +161,7 @@ Per-N radii (30 digits, old and new) are in [`RESULTS_TABLE.md`](RESULTS_TABLE.m
   N − 1 served centres plus the rebuilt one) was checked exactly: its true minimum radius lies within 3 × 10⁻¹² of the printed radius
   (0 mismatches). Local optimality is not attempted in 3-D.
 - **Our own envelope.** A packing of M circles minus M − N of them is a packing of N with the same radius. In version 2.4, 690 of
-  our records were beaten that way by our own record for a larger N (`crc_800` 1, `csq` 688, `scu` 1): each is now that
+  our records were improved that way by our own record for a larger N (`crc_800` 1, `csq` 688, `scu` 1): each is now that
   packing with the extra circles removed (265 of them then polished with the square's SLP solver, `solver/slp_big.py`, into the space the removed circles left),
   certified again by both checkers; median gain +0.0052 %, largest +0.356 %.
 - **The other tables:** no new sizes; no further improvements. 1,340 records are
@@ -197,11 +197,11 @@ Per-N radii (30 digits, old and new) are in [`RESULTS_TABLE.md`](RESULTS_TABLE.m
   written checkers, `checkers/certify_ball.py` (checker A) and `checkers/verify_exact_ball.py` (checker B): the wall test
   |c|² ≤ (1 − r)² and every pair test |cᵢ − cⱼ|² ≥ (2r)² are exact integer comparisons; no rounding anywhere. Frame: the unit ball
   centred at the origin — the frame of Packomania's own `hsp` files.
-- **Claim policy (balls):** a record must beat, by more than one part in 10¹⁰ (and the printed radius by more than 2 × 10⁻¹²), the
+- **Claim policy (balls):** a record must exceed, by more than one part in 10¹⁰ (and the printed radius by more than 2 × 10⁻¹²), the
   largest of Packomania's printed radius, the best construction from **Cohn's Table of Spherical Codes** (spherical-codes.org; the
   codes are by the contributors listed there — M ≥ N points on the sphere |c| = 1 − r, or M ≥ N − 1 points plus a ball at the centre;
   the table's rounded cosines are read at their most favourable value) and the printed radius of any larger N. Those code
-  constructions already beat Packomania's entry at 4 hsp4, 59 hsp5 and 114 hsp6 sizes; they are
+  constructions already exceed Packomania's entry at 4 hsp4, 59 hsp5 and 114 hsp6 sizes; they are
   Cohn's table's results, not ours, and none of them is claimed here. A prior-art check (September 2026) found no other published radius above Packomania's for these
   tables: the public zerothesis.com hypersphere challenges (scored at twelve sizes N ≤ 100 in each dimension) list no
   entry above it, and no paper or dataset of 2024–2026 that we found treats equal balls in a 4-, 5- or 6-dimensional
@@ -238,10 +238,10 @@ Per-N radii (30 digits, old and new) are in [`RESULTS_TABLE.md`](RESULTS_TABLE.m
   Communications 320, 109990 (2026), published better packings of equal circles in a square for 138 of these sizes, and
   packings equal to ours to within one part in 10⁹ (the same packing) for the other 4 (N = 426, 437, 514, 612)
   (their supplementary materials 3 and 4; the values are not listed on Packomania). Our literature gate had missed the paper; the
-  first correction notice posted on version 2.2 counted the 138 beaten sizes only. Withdrawn sizes (all in N = 405–999):
+  first correction notice posted on version 2.2 counted the 138 improved sizes only. Withdrawn sizes (all in N = 405–999):
   405, 416, 420, 423, 426, 428, 429, 432, 433, 434, 437, 442, 446, 447, 452, 454, 455, 457, 465, 466, 467, 470, 471, 475, 488, 494, 495, 496, 498, 499, 501, 503, 507, 508, 509, 510, 511, 514, 518, 520, 524, 526, 527, 529, 530, 532, 533, 534, 535, 536, 537, 540, 541, 542, 543, 544, 547, 550, 553, 554, 555, 556, 557, 559, 563, 564, 565, 568, 569, 570, 571, 573, 575, 576, 577, 579, 580, 581, 589, 590, 591, 592, 594, 600, 604, 610, 612, 615, 619, 622, 623, 624, 625, 628, 630, 631, 634, 637, 641, 642, 644, 647, 648, 649, 650, 675, 676, 677, 678, 680, 731, 732, 733, 783, 784, 785, 840, 842, 844, 883, 888, 889, 890, 902, 909, 912, 930, 943, 944, 945, 946, 947, 953, 954, 955, 956, 958, 990, 991, 992, 998, 999. 41 of them had a local-optimality certificate. The square's claim gate now
-  includes that paper (its per-N radii, printed to 16 significant digits; a record must beat it by more than one part in 10⁹, anything
-  closer counts as the same packing); 13 square records at sizes the paper covers still beat it. Every table's
+  includes that paper (its per-N radii, printed to 16 significant digits; a record must exceed it by more than one part in 10⁹, anything
+  closer counts as the same packing); 13 square records at sizes the paper covers still exceed it. Every table's
   literature gate was re-audited against the published data of 2019–2026 papers before this version.
 - **Table 16 — equal spheres in a cube (`scu`, Packomania page last updated 25-Jun-2013):** **455 records**, N = 95–978
   (418 at N = 201–1008, 37 at N = 94–200). Largest gains in radius: N = 937 +1.255 %, N = 938 +1.023 %, N = 939 +0.956 %, N = 787 +0.783 %; median +0.00047 %; 96 gain more
@@ -254,7 +254,7 @@ Per-N radii (30 digits, old and new) are in [`RESULTS_TABLE.md`](RESULTS_TABLE.m
   Then exact certification by two independently written checkers, `checkers/certify_cube.py` (checker A) and
   `checkers/verify_exact_cube.py` (checker B): walls are exact rational bounds and every pair is an exact integer test; no rounding
   anywhere. Frame: cube of side 1 centred at the origin — the frame of Packomania's own `scu` files.
-- **Claim policy (cube):** a record must beat the largest of Packomania's radius (from the page itself: its radius list and eight
+- **Claim policy (cube):** a record must exceed the largest of Packomania's radius (from the page itself: its radius list and eight
   coordinate files are older than the page), the Lai et al. (2023) radius at N = 94–200, a public N = 203 result (GitHub, September
   2026) and any larger N's radius on the page, by more than one part in 10¹⁰, and the printed radius by more than 2 × 10⁻¹². 31 cube
   records are bounded by Lai et al. For every claimed size, Packomania's own coordinate file was checked exactly to be a valid packing at
@@ -269,8 +269,8 @@ Per-N radii (30 digits, old and new) are in [`RESULTS_TABLE.md`](RESULTS_TABLE.m
 - **4,666 records** (v2.1: 4,534) in **fifteen** tables: **132 more sizes where we had no record before** and
   **251 records improved further** (largest: `crc_300` N = 197 +0.060 %, `crc_300` N = 235 +0.054 %, `csq` N = 724 +0.028 %, `crc_300` N = 227 +0.027 %).
 - **Tables 14 and 15 — the regular 16-gon (`cxd`) and 15-gon (`cpd`):** 96 records.
-- **The regular 16-gon (`cxd`, Packomania page last updated 07-Mar-2023):** **66 records**, N = 55–199. Largest gains in radius: N = 148 +0.066 %, N = 146 +0.041 %, N = 138 +0.039 %, N = 131 +0.033 %; median +0.0019 %. At 1 of these sizes a published packing (Amore 2023 or Lai, Hao, Yue & Zhou 2025) is better than the page's, and the record beats that one. Against the page's own packing: 55 new arrangements, 4 refinements, 7 small gains.
-- **The regular 15-gon (`cpd`, Packomania page last updated 14-Dec-2020):** **30 records**, N = 53–122. Largest gains in radius: N = 112 +0.156 %, N = 69 +0.124 %, N = 113 +0.107 %, N = 106 +0.064 %; median +0.0081 %. At 15 of these sizes a published packing (Amore 2023) is better than the page's, and the record beats that one. Against the page's own packing: 29 new arrangements, 0 refinements, 1 small gain.
+- **The regular 16-gon (`cxd`, Packomania page last updated 07-Mar-2023):** **66 records**, N = 55–199. Largest gains in radius: N = 148 +0.066 %, N = 146 +0.041 %, N = 138 +0.039 %, N = 131 +0.033 %; median +0.0019 %. At 1 of these sizes a published packing (Amore 2023 or Lai, Hao, Yue & Zhou 2025) is better than the page's, and the record exceeds that one. Against the page's own packing: 55 new arrangements, 4 refinements, 7 small gains.
+- **The regular 15-gon (`cpd`, Packomania page last updated 14-Dec-2020):** **30 records**, N = 53–122. Largest gains in radius: N = 112 +0.156 %, N = 69 +0.124 %, N = 113 +0.107 %, N = 106 +0.064 %; median +0.0081 %. At 15 of these sizes a published packing (Amore 2023) is better than the page's, and the record exceeds that one. Against the page's own packing: 29 new arrangements, 0 refinements, 1 small gain.
 - **How (15- and 16-gon):** start from the better of Packomania's published packing and Amore's published packing for the same N
   (23 records started from Amore's), polish it with the sequential-LP solver, then basin
   hopping (move the least-held circles into the largest holes, or shake a region) with a polish after every move
@@ -281,11 +281,11 @@ Per-N radii (30 digits, old and new) are in [`RESULTS_TABLE.md`](RESULTS_TABLE.m
   still undecided at about 10⁻²⁰⁰ counts as a failure, so neither can accept an invalid packing; pairs are exact integer tests.
   Frame: circumradius 1, centred at the origin, one side horizontal at the bottom (the 16-gon therefore also has a horizontal top
   side; the 15-gon has a vertex at (0, 1)) — the frame of Packomania's own `cxd` and `cpd` files.
-- **Claim policy (15- and 16-gon):** a record must beat the largest of Packomania's printed radius, Amore's radius for the same N
+- **Claim policy (15- and 16-gon):** a record must exceed the largest of Packomania's printed radius, Amore's radius for the same N
   (P. Amore, *Circle packing in regular polygons*, Phys. Fluids 35, 027130 (2023); radius recomputed from his published
   coordinates, Zenodo record 7574070) and, for the 16-gon at N = 151–200, the value in Table 9 of Lai, Hao, Yue & Zhou,
   Computers & Operations Research (2025), by more than one part in 10¹⁰, and the printed radius by more than 2 × 10⁻¹² (it is
-  printed to 12 decimals). Every record beats that bar by at least 3.0e-09 (relative). For every
+  printed to 12 decimals). Every record exceeds that bar by at least 3.0e-09 (relative). For every
   claimed size, Packomania's printed radius was re-derived from its own coordinate file in this frame and its mirror images, and
   the file was checked exactly to be a valid packing at the printed radius minus 2 × 10⁻¹²: 0 mismatches. Local optimality is not
   attempted for the polygons; no polygon packing is claimed locally optimal.
@@ -313,10 +313,10 @@ Version 2.0 (below) was built and verified, and is published together with this 
   The pentagon's walls have irrational normals and distance, so both decide every wall test exactly in ℚ(√5, √(10 ± 2√5))
   (a sign test, then one squaring): no inner polygon, no radius given away. Frame: circumradius 1, centred at the origin, one
   vertex at (0, 1), bottom side horizontal — the frame of Packomania's own `cpt` files.
-- **Claim policy (pentagon):** a record must beat the larger of Packomania's printed radius and Amore's radius for the same N
+- **Claim policy (pentagon):** a record must exceed the larger of Packomania's printed radius and Amore's radius for the same N
   (P. Amore, *Circle packing in regular polygons*, Phys. Fluids 35, 027130 (2023), reference [2] of the page; radius recomputed from
   his published coordinates, Zenodo record 7574070) by more than one part in 10¹⁰, and the printed radius by more than 2 × 10⁻¹²
-  (it is printed to 12 decimals). At N = 49–200 Amore's packings beat the page nowhere; every pentagon record beats
+  (it is printed to 12 decimals). At N = 49–200 Amore's packings exceed the page nowhere; every pentagon record exceeds
   both by at least 6.4e-09 (relative). For every claimed size, Packomania's printed radius was re-derived from
   its own coordinate file in this frame and mirrored (x → −x), and the file was checked exactly to be a valid packing at the printed
   radius minus 2 × 10⁻¹²: 0 mismatches. Local optimality is not attempted for the pentagon (`checkers/lopt.py` handles the
@@ -397,9 +397,9 @@ Version 2.0 (below) was built and verified, and is published together with this 
   (his 2010 note: "many of them can be improved"); the table is also sparse and not monotone in N. Amore & Morales (Discrete Comput.
   Geom. 70 (2023) 249–267) and ZeroThesis (2026) noted that before us; we claim no discovery there.
 - **What we claim on the square, and what we don't.** A packing of a larger listed N with circles removed is a packing of N, and
-  it is Specht's packing, not ours. So on `csq` we claim a size only if our certified radius beats Packomania's **monotone
+  it is Specht's packing, not ours. So on `csq` we claim a size only if our certified radius exceeds Packomania's **monotone
   envelope** (the best listed radius at any N' ≥ N), by more than 1e-10 relative and 2e-12 absolute (the table prints 12
-  decimals), and also beats Amore & Morales' published values (1 of our square packing fails one of these tests
+  decimals), and also exceeds Amore & Morales' published values (1 of our square packing fails one of these tests
   and is not claimed; N = 3000 is theirs). Sources of the 630: 319 are standard hexagonal row lattices
   (alternating or shifted rows fitted to the square, minus the least-used circles; 54 distinct lattices; row
   lattices of this kind are classical, the table entries are new), 87 are deletion seeds polished above the envelope,
@@ -454,7 +454,7 @@ Version 2.0 (below) was built and verified, and is published together with this 
   cannot be re-derived). **81 new records**, largest gains N = 222 +0.078 %, N = 233 +0.069 %, N = 227 +0.064 %;
   72 of them certified locally optimal. Checked by checker A and by a new, independently written checker B
   (`checkers/verify_exact_semi.py`). For N = 151–200 we compare against Lai, Hao, Yue & Zhou (2025, Table 8) instead of Packomania:
-  35 semicircle packings that beat the website but not that paper (or cannot be checked) are listed as not claimed.
+  35 semicircle packings that exceed the website but not that paper (or cannot be checked) are listed as not claimed.
 - **2,105 records in total** (v1.2: 1,986). In the ten earlier tables: **38 more
   sizes** and **368 records improved further** over v1.2 (largest: `crc_700` N = 209 +0.443 %, `crc_700` N = 403 +0.390 %, `crc_700` N = 417 +0.368 %, `crc_400` N = 276 +0.291 %).
   Largest gain over Packomania: `crc_700` N = 286, +0.752 % in radius.
@@ -485,7 +485,7 @@ Version 2.0 (below) was built and verified, and is published together with this 
 - **Possible prior art we could not check:** Lin, Lai & Wang, *Probability-based monotonic basin-hopping algorithm for packing
   equal circles in a rectangular container*, 2023 China Automation Congress, pp. 2602–2606 (doi:10.1109/CAC59555.2023.10450196),
   report better values than the best known for 25 of 51 fixed-rectangle instances. The paper is closed access and the instances
-  are not listed in its abstract. Where it overlaps these tables, their values, not Packomania's, are the ones to beat.
+  are not listed in its abstract. Where it overlaps these tables, their values, not Packomania's, are the ones to compare against.
 
 ## Cumulative since version 1.0 (as of version 1.6)
 
@@ -501,7 +501,7 @@ Version 2.0 (below) was built and verified, and is published together with this 
   For **1,340** of the 6,071 packings, two independently written checkers (`checkers/lopt.py`, float-rigorous;
   `checkers/verify_lopt.py`, exact rational in ℚ(√2)) prove: every feasible packing whose load-bearing circles and radius lie
   within an explicit distance ρ of ours (median ρ = 7.1e-09 r) has radius at most ours + Δ (Δ ≤ 3e-22 r in every case,
-  median 4e-44 r), and a true local maximum lies within t₀ of ours. In plain words: no small nudge beats these packings.
+  median 4e-44 r), and a true local maximum lies within t₀ of ours. In plain words: no small nudge improves these packings.
   Of the other 4,731: 1012 carry a first-order flex (a sliding or buckling motion the first-order theorem cannot
   exclude) and 3719 could not be certified by this method; none of them is claimed locally optimal. Verdict, ρ
   and Δ for every packing: [`LOCAL_OPTIMALITY.csv`](LOCAL_OPTIMALITY.csv). Theorem and proof: docstring of `checkers/lopt.py`.
@@ -562,12 +562,12 @@ arrangement, 371 small gains we do not claim as new structures.
 
 Packomania is not the only record: two papers improved some of these tables without their results reaching the site.
 - **Lai, Hao, Yue & Zhou**, *Computers & Operations Research* 181 (2025) 107099 — better values for N = 151–200 in the triangle and
-  the quadrant. Our results there beat the website but **not** the paper (compared at the paper's 8 printed decimals, after checking
-  the paper rounds rather than truncates), except **triangle N = 199**, which beats both. The other sizes in that window are
+  the quadrant. Our results there exceed the website but **not** the paper (compared at the paper's 8 printed decimals, after checking
+  the paper rounds rather than truncates), except **triangle N = 199**, which exceeds both. The other sizes in that window are
   excluded.
 - **López & Beasley**, *EJOR* 214 (2011) 512–525 (and López's thesis, Table 4.5) — improvements on the 5 × 1 and 10 × 1
   rectangles (= `crc_200`, `crc_100`) at 15 values of N whose radii were never published; those N are excluded.
-331 packings that beat the website were excluded this way; they are listed at the end of `RESULTS_TABLE.md`.
+331 packings that exceed the website were excluded this way; they are listed at the end of `RESULTS_TABLE.md`.
 
 ## Credit, citation, licence
 

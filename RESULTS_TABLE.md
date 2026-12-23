@@ -26,7 +26,7 @@ Every row: BOTH independent exact checkers say IMPROVES and the radius gain exce
 | scu | cube, side 1 (spheres) | 455 | 96 | 210 | 121 | 28 | +1.26e-02 (937) |
 | ssp | sphere of radius 1 (spheres) | 587 | 4 | 73 | 205 | 305 | +5.91e-04 (918) |
 
-**Total claimable: 6071 records.** Beat the Packomania table but NOT claimable (prior-art gate): 331 (listed at the end with the reason).
+**Total claimable: 6071 records.** Larger than the Packomania value but NOT claimable (prior-art gate): 331 (listed at the end with the reason).
 
 Precision column: **hp** = coordinates refined in high precision (about 30 digits); **dp** = double-precision coordinates written as exact decimals, radius rounded down to 25 digits (the square, the regular polygons: pentagon, 15-gon, 16-gon, the cube and the balls in 4 to 6 dimensions). Either way the certificate is checked exactly.
 
@@ -6207,7 +6207,7 @@ Precision column: **hp** = coordinates refined in high precision (about 30 digit
 | 998 | 0.08495888757384603189234722 | 0.084958883804 | +4.437e-08 | dp |
 | 1000 | 0.08486608969409490523428156 | 0.084866089682 | +1.425e-10 | dp |
 
-## Beat the Packomania table, but NOT claimed (published prior art is better or unverifiable)
+## Larger than the Packomania value, but NOT claimed (published prior art is better or unverifiable)
 
 | shelf | N | our radius | reason |
 |---|---|---|---|

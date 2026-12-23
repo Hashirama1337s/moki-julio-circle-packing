@@ -866,7 +866,7 @@ z
 " style="fill: #d95926; stroke: #1c2026; stroke-linejoin: miter"/>
     </g>
     <g id="text_51">
-     <text style="font-size: 13px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e8edf2" x="732.025156" y="602.285035" transform="rotate(-0 732.025156 602.285035)">since beaten by others</text>
+     <text style="font-size: 13px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e8edf2" x="732.025156" y="602.285035" transform="rotate(-0 732.025156 602.285035)">since improved by others</text>
     </g>
     <g id="patch_70">
      <path d="M 695.625156 621.46816 
@@ -877,7 +877,7 @@ z
 " style="fill: #199e70; stroke: #1c2026; stroke-linejoin: miter"/>
     </g>
     <g id="text_52">
-     <text style="font-size: 13px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e8edf2" x="732.025156" y="621.46816" transform="rotate(-0 732.025156 621.46816)">since tied</text>
+     <text style="font-size: 13px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e8edf2" x="732.025156" y="621.46816" transform="rotate(-0 732.025156 621.46816)">since matched</text>
     </g>
    </g>
   </g>
@@ -885,7 +885,7 @@ z
    <text style="font-weight: 700; font-size: 21px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e8edf2" x="27" y="38.016" transform="rotate(-0 27 38.016)">6,071 records released; 4,063 still the best known on 2026-10-18</text>
   </g>
   <g id="text_54">
-   <text style="font-size: 14px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #9aa4ae" x="27" y="65.664" transform="rotate(-0 27 65.664)">Per container. Records others have since beaten or tied are no longer claimed. Number at each bar: still best known (of released).</text>
+   <text style="font-size: 14px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #9aa4ae" x="27" y="65.664" transform="rotate(-0 27 65.664)">Per container. Records others have since improved or matched are no longer claimed. Number at each bar: still best known (of released).</text>
   </g>
  </g>
  <defs>

@@ -10,7 +10,7 @@ also asserts the facts the triangle figure shows (11 shared frame points, 20 con
 
 **Caption.** Six of the record packings that were still the best known on 2026-10-18, one per container shape, drawn from
 the certificates in this repository. In each, equal circles are as large as possible without overlapping each other or
-the edge. The percentage is how much larger the radius is than the published record it beat. Most gains are small (here
+the edge. The percentage is how much larger the radius is than the published record before it. Most gains are small (here
 0.014 % to 0.37 %); the pictures show new arrangements, not new kinds of packing.
 
 **Alt text.** Six panels of tightly packed green circles inside a rectangle, a right triangle, a quarter circle, a half
@@ -34,24 +34,24 @@ quarter circle N = 63, 1.679107e-04; half circle N = 41, 1.892882e-04; pentagon 
 
 ## 2. `figures/scoreboard.svg`
 
-**Point.** Of 6,071 released records, 4,063 still stand; most of the ones others beat are in the square table.
+**Point.** Of 6,071 released records, 4,063 still stand; most of the ones others improved are in the square table.
 
 **Caption.** Every released record, per container, split into those still the best known on 2026-10-18 (blue), those
-others have since beaten (orange) and those since tied (green). The number at each bar is "still best known of
-released". Most of the 1,974 beaten records are in the square table (1,727 of 2,213); 34 cube records were tied. We no
-longer claim any beaten or tied record; each is listed with its source in SUPERSEDED.csv.
+others have since improved (orange) and those since matched (green). The number at each bar is "still best known of
+released". Most of the 1,974 improved records are in the square table (1,727 of 2,213); 34 cube records were matched. We no
+longer claim any improved or matched record; each is listed with its source in SUPERSEDED.csv.
 
 **Alt text.** Horizontal stacked bar chart of 21 containers. The square has 2,213 records of which 486 still stand; the
-cube 455 with 232 standing and 34 tied; 6-D balls 77 with 23 standing; most other containers are entirely blue.
+cube 455 with 232 standing and 34 matched; 6-D balls 77 with 23 standing; most other containers are entirely blue.
 
 **Sources.**
 | item | file | field |
 |---|---|---|
 | released per table (6,071) | `MANIFEST.csv` | rows per `shelf` |
-| beaten (1,974) / tied (34) | `SUPERSEDED.csv` | `status` = BEATEN or BEATEN_BY_LARGER_N -> beaten; TIED -> tied |
-| still best known (4,063) | computed | released - beaten - tied |
+| improved (1,974) / matched (34) | `SUPERSEDED.csv` | `status` = BEATEN or BEATEN_BY_LARGER_N -> improved; TIED -> matched |
+| still best known (4,063) | computed | released - improved - matched |
 | container names | `RESULTS_TABLE.md` | summary table, column `container` |
-| square 1,727 beaten / 486 standing; cube 34 tied | `SUPERSEDED.csv`, `MANIFEST.csv` | counts per table (match the README table) |
+| square 1,727 improved / 486 standing; cube 34 matched | `SUPERSEDED.csv`, `MANIFEST.csv` | counts per table (match the README table) |
 
 ## 3. `figures/triangle16_two_optima.svg`
 
