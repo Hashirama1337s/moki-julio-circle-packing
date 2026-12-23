@@ -229,7 +229,7 @@ It prints `6071 released; 2008 since improved or matched; 4063 still best-known 
 - **Hypersphere / 4-, 5-, 6-D ball** - the same idea in more than three dimensions; distances are computed the same
   way, with more coordinates.
 
-## Others on these questions
+## People carrying these questions further
 
 With thanks. The records and proofs here are meant to be used and improved. We have not re-run these works, and none is a
 review of this repository. The exact versions we read are in a [dated record](https://hashirama1337s.github.io/for-human-reviewers/outside-work-2026-12-23.md)
