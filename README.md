@@ -237,7 +237,10 @@ Questions this work leaves open, with pointers to the files in this repository t
   16 circles have been known since 1995; Graham and Lubachevsky describe them as equivalent packings that differ in the
   placement of four circles. Our proof puts both into the same interval, less than 4 x 10^-34 wide, around the best
   possible radius, but it cannot tell whether their exact radii are equal, so it does not say whether one of them, or
-  both, are optimal. *Status:* UNTESTED observation from this work (not attempted here). *Start here:*
+  both, are optimal. *Status:* answered since, if the argument stands (updated 23 December 2026): a computer-assisted
+  [note by seshat1789](https://github.com/seshat1789/leaps-in-bounds/tree/46c0827775ef59a3375bc97eb40e72207f7b3d0e/research/circle-in-equilateral-16),
+  which compares the two arrangements from our enclosure, reports that both have exactly the same size. It states that
+  it has no outside review or Lean proof; we have not checked it. *Start here:*
   [proofs/triangle16/](proofs/triangle16/): clusters 0 and 1 are the two arrangements, each held in place by 33 contacts
   (20 circle-to-circle, 13 circle-to-wall) with one loose circle; writing those contacts as exact equations and comparing
   their solutions is one route to the answer. *Ceiling:* the case N = 16 settled completely, including which arrangements
@@ -245,12 +248,13 @@ Questions this work leaves open, with pointers to the files in this repository t
 - **Is the best-known packing of 17 circles in a triangle optimal.** Proofs exist for up to 15 circles, for the triangular
   numbers, and (here) for 16. Our search engine already gives an upper bound for 17 within about 1 part in 10,000 of the
   best-known value (3 - sqrt 3)/6, but that run was checked by one checker only and is not a proof; 18 and 19 were not
-  decided (for 18, a second arrangement comes within 4 x 10^-7 of the best). *Status:* open as far as our dated search
-  found (2026-11-17; arXiv, Zenodo and web searches for optimality proofs of circle packings in the equilateral triangle,
-  and the works citing the 1997 proof for 14 circles). *Start here:* section 9 of [proofs/triangle16/](proofs/triangle16/)
-  and its engine `tri_engine.py`, two tree checkers and local-certificate tools; what is missing for 17 is the step that
-  pins down every near-best arrangement and certifies it locally. *Ceiling:* a computer-assisted proof for 17 circles,
-  checked by two independent programs.
+  decided (for 18, a second arrangement comes within 4 x 10^-7 of the best). *Status:* answered since our search of
+  17 November 2026 (updated 23 December 2026): a Lean proof by seshat1789 shows that the best-known packing is optimal,
+  in the Leaps in Bounds database
+  ([pull request 490](https://github.com/daniel-munro/leaps-in-bounds/pull/490), December 2026). We have not re-run it. *Start here:* section 9 of [proofs/triangle16/](proofs/triangle16/)
+  and its engine `tri_engine.py`, two tree checkers and local-certificate tools; what was missing for 17 here is the step that
+  pins down every near-best arrangement and certifies it locally. *Ceiling:* 18 and 19 circles, for which the same author
+  has posted arguments for review.
 - **Packings that can still wiggle at first order.** Of the 4,731 packings without a local-optimality certificate, 1,012
   have a "first-order flex": a small sliding or buckling motion that the first-order test cannot rule out. We did not
   check whether those motions can actually make the circles larger. *Status:* UNTESTED observation from this work (not
@@ -264,8 +268,11 @@ Questions this work leaves open, with pointers to the files in this repository t
   to extend. *Ceiling:* certified local optimality for the sphere and ball records that still stand.
 - **Do 20 circles fit in a triangle no better than 21.** Twenty-one circles fit perfectly in a triangle as a stack of rows
   (6, 5, 4, 3, 2, 1). A conjecture attributed to Erdős and to Oler says that removing one circle never lets the rest fit
-  in a smaller triangle; it is proved for 3, 6, 10 and 15 circles minus one, but not, in print, for 21 minus one.
-  *Status:* a published proof for 20 circles: announced by Payan (1997, Section 8: 'the proof being far too long, we will
+  in a smaller triangle; at our release it was proved for 3, 6, 10 and 15 circles minus one, but not, in print, for 21
+  minus one. *Status:* answered since (updated 23 December 2026): a Lean proof by seshat1789 (Leaps in Bounds,
+  [pull request 490](https://github.com/daniel-munro/leaps-in-bounds/pull/490)) and a separate computer-assisted
+  verification on [Zenodo](https://doi.org/10.5281/zenodo.25295678) (16 December 2026) both cover 20 circles; we have
+  checked neither. History: announced by Payan (1997, Section 8: 'the proof being far too long, we will
   not present it in this article'), never published as far as our search of 2026-11-17 found. *Start here:* the engine and checkers in
   [proofs/triangle16/](proofs/triangle16/); unlike 16, the best packing of 20 has a hole, so the local stage has to
   certify a whole family of positions rather than one point. *Ceiling:* the next case of a named conjecture from 1961,
