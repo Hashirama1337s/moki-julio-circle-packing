@@ -2,6 +2,8 @@
 
 **6,071 record packings of equal circles, spheres and higher-dimensional balls, each verified by two separately written exact checkers; others have since beaten or tied 2,008 of them, and 4,063 were still the best known on 2026-10-18.**
 
+![Record packings: How tightly can equal circles and spheres be packed? 6,071 records set, 4,063 were still the best on 2026-10-18.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.22981305](brand/doi.svg)](https://doi.org/10.5281/zenodo.22981305) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 2.7.1
